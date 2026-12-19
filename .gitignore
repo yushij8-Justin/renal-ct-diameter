@@ -1,0 +1,18 @@
+# Default deny. Never commit inputs, generated tables, credentials or local QA files.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/synthetic_demo.py
+!/renal_measure/
+!/renal_measure/__init__.py
+!/renal_measure/__main__.py
+!/renal_measure/api.py
+!/renal_measure/geometry.py
+!/renal_measure/continuous.py
+!/renal_measure/events.py
+!/tests/
+!/tests/test_geometry.py
+!/tests/test_api.py
+!/tests/test_events.py
+!/tests/test_continuous.py
